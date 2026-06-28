@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LaundryGo • Laundry Pickup & Delivery</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#beranda" class="logo">
+          <i class="fas fa-tshirt"></i>
+          <span>LaundryGo</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#carakerja">Cara Kerja</a></li>
+          <li><a href="#harga">Harga</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a
+            href="https://wa.me/6282398433625?text=Hallo%2C%20saya%20ingin%20memesan%20layanan%20LaundryGo.%20Bisnis%20ini%20milik%20Alya%20dan%20Mutia."
+            target="_blank"
+            class="btn-primary"
+          >
+            <i class="fab fa-whatsapp"></i> Pesan Sekarang
+          </a>
+          <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="beranda" class="hero">
+      <div class="container hero-container">
+        <div
+          class="hero-content"
+          data-aos="fade-right"
+          data-aos-duration="1000"
+        >
+          <div class="hero-badge">✨ Layanan Pickup & Delivery</div>
+          <h1>Laundry Praktis <br /><span>Tanpa Keluar Rumah</span></h1>
+          <p>
+            LaundryGo merupakan layanan laundry modern berbasis pickup &
+            delivery yang membantu mahasiswa, pekerja, dan masyarakat agar tidak
+            perlu datang ke outlet laundry.
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="https://wa.me/6282398433625?text=Hallo%2C%20saya%20ingin%20memesan%20layanan%20LaundryGo.%20Bisnis%20ini%20milik%20Alya%20dan%20Mutia."
+              target="_blank"
+              class="btn-primary"
+            >
+              <i class="fab fa-whatsapp"></i> Pesan Sekarang
+            </a>
+            <a href="#harga" class="btn-outline">Lihat Harga</a>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/2961/2961986.png"
+            alt="Laundry illustration"
+          />
+          <div class="floating-card glass">
+            <i class="fas fa-check-circle"></i>
+            <span>+1000 Pelanggan Puas</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path
+            d="M0,60 C480,120 960,0 1440,60 L1440,120 L0,120 Z"
+            fill="#F8FBFF"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== STATISTIK ===== -->
+    <section class="stats" data-aos="fade-up" data-aos-duration="800">
+      <div class="container stats-grid">
+        <div class="stat-card glass">
+          <span class="counter" data-target="1500">0</span>+
+          <p>Pelanggan</p>
+        </div>
+        <div class="stat-card glass">
+          <span class="counter" data-target="50">0</span>+
+          <p>Mitra Laundry</p>
+        </div>
+        <div class="stat-card glass">
+          <span class="counter" data-target="4.9">0</span>★
+          <p>Rating</p>
+        </div>
+        <div class="stat-card glass">
+          <span>24</span> Jam
+          <p>Customer Service</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TENTANG ===== -->
+    <section id="tentang" class="about" data-aos="fade-up">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="section-tag">Tentang Kami</span>
+          <h2>Kenapa Harus <span>LaundryGo?</span></h2>
+          <div class="problem-solution">
+            <div class="problem glass">
+              <i class="fas fa-times-circle"></i>
+              <div>
+                <h4>Permasalahan</h4>
+                <p>
+                  Mahasiswa kos dan pekerja sering kesulitan mencuci pakaian
+                  karena jadwal yang padat.
+                </p>
+              </div>
+            </div>
+            <div class="solution glass">
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <h4>Solusi</h4>
+                <p>
+                  LaundryGo menyediakan layanan pickup & delivery berbasis
+                  website sehingga pelanggan cukup memesan dari rumah.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="about-features">
+            <span><i class="fas fa-shield-alt"></i> Aman & Terpercaya</span>
+            <span><i class="fas fa-clock"></i> Tepat Waktu</span>
+            <span><i class="fas fa-star"></i> Kualitas Premium</span>
+          </div>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/4419/4419662.png"
+            alt="LaundryGo"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEUNGGULAN ===== -->
+    <section id="keunggulan" class="features" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Keunggulan</span>
+        <h2 class="section-title">Mengapa Memilih <span>Kami?</span></h2>
+        <div class="features-grid">
+          <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-truck"></i></div>
+            <h4>Pickup Gratis</h4>
+            <p>Jemput gratis tanpa biaya tambahan</p>
+          </div>
+          <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+            <h4>Delivery Cepat</h4>
+            <p>Pengantaran tepat waktu</p>
+          </div>
+          <div class="feature-card glass">
+            <div class="feature-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h4>Tracking Real Time</h4>
+            <p>Pantau status laundry Anda</p>
+          </div>
+          <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+            <h4>Pembayaran Cashless</h4>
+            <p>Berbagai metode digital</p>
+          </div>
+          <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-star"></i></div>
+            <h4>Laundry Berkualitas</h4>
+            <p>Rapih dan wangi tahan lama</p>
+          </div>
+          <div class="feature-card glass">
+            <div class="feature-icon"><i class="fas fa-headset"></i></div>
+            <h4>Customer Service</h4>
+            <p>24 jam siap membantu</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LAYANAN ===== -->
+    <section id="layanan" class="services" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Layanan</span>
+        <h2 class="section-title">Yang Kami <span>Tawarkan</span></h2>
+        <div class="services-grid">
+          <div class="service-card glass">
+            <i class="fas fa-weight-hanging"></i>
+            <h4>Laundry Kiloan</h4>
+            <p>Cuci bersih & wangi</p>
+          </div>
+          <div class="service-card glass">
+            <i class="fas fa-tshirt"></i>
+            <h4>Laundry Satuan</h4>
+            <p>Perawatan khusus</p>
+          </div>
+          <div class="service-card glass">
+            <i class="fas fa-bolt"></i>
+            <h4>Express Laundry</h4>
+            <p>Selesai 1 jam</p>
+          </div>
+          <div class="service-card glass">
+            <i class="fas fa-iron"></i>
+            <h4>Setrika</h4>
+            <p>Rapih & profesional</p>
+          </div>
+          <div class="service-card glass">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h4>Pickup</h4>
+            <p>Jemput ke rumah</p>
+          </div>
+          <div class="service-card glass">
+            <i class="fas fa-shipping-fast"></i>
+            <h4>Delivery</h4>
+            <p>Antar ke rumah</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CARA KERJA ===== -->
+    <section id="carakerja" class="how-it-works" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Cara Kerja</span>
+        <h2 class="section-title">Mudah <span>Berikut</span></h2>
+        <div class="timeline">
+          <div class="step glass">
+            <div class="step-number">1</div>
+            <i class="fas fa-shopping-cart"></i>
+            <p>Pesan melalui website</p>
+            <div class="arrow">↓</div>
+          </div>
+          <div class="step glass">
+            <div class="step-number">2</div>
+            <i class="fas fa-user"></i>
+            <p>Driver menjemput pakaian</p>
+            <div class="arrow">↓</div>
+          </div>
+          <div class="step glass">
+            <div class="step-number">3</div>
+            <i class="fas fa-water"></i>
+            <p>Proses pencucian</p>
+            <div class="arrow">↓</div>
+          </div>
+          <div class="step glass">
+            <div class="step-number">4</div>
+            <i class="fas fa-home"></i>
+            <p>Pakaian diantar kembali</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HARGA ===== -->
+    <section id="harga" class="pricing" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Daftar Harga</span>
+        <h2 class="section-title">
+          Pilih Layanan <span>Sesuai Kebutuhan</span>
+        </h2>
+        <div class="pricing-grid">
+          <div class="price-card glass">
+            <div class="price-icon"><i class="fas fa-wind"></i></div>
+            <h4>Cuci Kering</h4>
+            <p class="price">Rp7.000<span>/kg</span></p>
+          </div>
+          <div class="price-card glass popular">
+            <div class="price-badge">Populer</div>
+            <div class="price-icon"><i class="fas fa-tshirt"></i></div>
+            <h4>Cuci Setrika</h4>
+            <p class="price">Rp9.000<span>/kg</span></p>
+          </div>
+          <div class="price-card glass">
+            <div class="price-icon"><i class="fas fa-bolt"></i></div>
+            <h4>Express</h4>
+            <p class="price">Rp15.000<span>/kg</span></p>
+          </div>
+          <div class="price-card glass">
+            <div class="price-icon"><i class="fas fa-bed"></i></div>
+            <h4>Bed Cover</h4>
+            <p class="price">Rp25.000</p>
+          </div>
+          <div class="price-card glass">
+            <div class="price-icon"><i class="fas fa-shoe-prints"></i></div>
+            <h4>Sepatu</h4>
+            <p class="price">Rp35.000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROMO ===== -->
+    <section class="promo" data-aos="zoom-in" data-aos-duration="800">
+      <div class="container promo-banner glass">
+        <div class="promo-icon"><i class="fas fa-gift"></i></div>
+        <div class="promo-content">
+          <h2>Diskon 30% <span>+ Gratis Ongkir</span></h2>
+          <p>
+            Khusus Pelanggan Baru! Gunakan kode <strong>LAUNDRYGO30</strong>
+          </p>
+          <a
+            href="https://wa.me/6282398433625?text=Hallo%2C%20saya%20ingin%20memesan%20layanan%20LaundryGo.%20Bisnis%20ini%20milik%20Alya%20dan%20Mutia."
+            target="_blank"
+            class="btn-primary"
+          >
+            <i class="fab fa-whatsapp"></i> Klaim Sekarang
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PEMBAYARAN ===== -->
+    <section class="payment" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Pembayaran</span>
+        <h2 class="section-title">Metode <span>Pembayaran</span></h2>
+        <div class="payment-icons">
+          <span><i class="fas fa-qrcode"></i> QRIS</span>
+          <span><i class="fas fa-mobile-alt"></i> OVO</span>
+          <span><i class="fas fa-credit-card"></i> GoPay</span>
+          <span><i class="fas fa-coins"></i> DANA</span>
+          <span><i class="fas fa-store"></i> ShopeePay</span>
+          <span><i class="fas fa-university"></i> Transfer Bank</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONI ===== -->
+    <section id="testimoni" class="testimonials" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Testimoni</span>
+        <h2 class="section-title">Apa Kata <span>Pelanggan?</span></h2>
+        <div class="testimonial-grid">
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/women/44.jpg"
+              alt="user"
+            />
+            <h4>Ayu</h4>
+            <div class="stars">★★★★★</div>
+            <p>“Sangat praktis, pakaian wangi dan rapi!”</p>
+          </div>
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/men/32.jpg"
+              alt="user"
+            />
+            <h4>Budi</h4>
+            <div class="stars">★★★★★</div>
+            <p>“Cepat dan driver ramah. Rekomend!”</p>
+          </div>
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/women/68.jpg"
+              alt="user"
+            />
+            <h4>Cindy</h4>
+            <div class="stars">★★★★☆</div>
+            <p>“Tracking realtime membantu banget.”</p>
+          </div>
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/men/75.jpg"
+              alt="user"
+            />
+            <h4>Dedi</h4>
+            <div class="stars">★★★★★</div>
+            <p>“Harga bersahabat, kualitas premium.”</p>
+          </div>
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/women/90.jpg"
+              alt="user"
+            />
+            <h4>Eka</h4>
+            <div class="stars">★★★★★</div>
+            <p>“LaundryGo solusi buat anak kos.”</p>
+          </div>
+          <div class="testi-card glass">
+            <img
+              src="https://randomuser.me/api/portraits/men/52.jpg"
+              alt="user"
+            />
+            <h4>Fajar</h4>
+            <div class="stars">★★★★★</div>
+            <p>“Pengiriman tepat waktu, bersih sekali.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Pertanyaan <span>Umum</span></h2>
+        <div class="accordion">
+          <div class="accordion-item glass">
+            <button class="accordion-btn">
+              Bagaimana cara memesan? <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>
+                Pesan melalui website, pilih layanan, lalu driver akan menjemput
+                pakaian Anda.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item glass">
+            <button class="accordion-btn">
+              Berapa lama proses laundry? <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>Proses reguler 2-3 jam, express 1 jam selesai.</p>
+            </div>
+          </div>
+          <div class="accordion-item glass">
+            <button class="accordion-btn">
+              Apakah gratis ongkir? <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>Gratis ongkir untuk pelanggan baru dan promo tertentu.</p>
+            </div>
+          </div>
+          <div class="accordion-item glass">
+            <button class="accordion-btn">
+              Metode pembayaran apa saja? <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>QRIS, OVO, GoPay, DANA, ShopeePay, Transfer Bank.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAK ===== -->
+    <section id="kontak" class="contact" data-aos="fade-up">
+      <div class="container">
+        <span class="section-tag">Kontak</span>
+        <h2 class="section-title">Hubungi <span>Kami</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info glass">
+            <div class="contact-item">
+              <i class="fas fa-map-pin"></i>
+              <div>
+                <h4>Alamat</h4>
+                <!-- ALAMAT DIPERBARUI -->
+                <p>Talise, Palu, Sulawesi Tengah</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>halo@laundrygo.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-instagram"></i>
+              <div>
+                <h4>Instagram</h4>
+                <p>@laundrygo</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>+62 823 9843 3625</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Jam Operasional</h4>
+                <p>24 Jam Nonstop</p>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/6282398433625?text=Hallo%2C%20saya%20ingin%20memesan%20layanan%20LaundryGo.%20Bisnis%20ini%20milik%20Alya%20dan%20Mutia."
+              target="_blank"
+              class="btn-primary"
+            >
+              <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+            </a>
+          </div>
+          <div class="contact-map glass">
+            <!-- LINK MAPS DIPERBARUI -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15967.345678901234!2d119.8722!3d-0.8817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbe5e0b9b4b6a6d%3A0x8e8b6a5e5e5e5e5e!2sTalise%2C%20Palu%2C%20Sulawesi%20Tengah!5e0!3m2!1sid!2sid!4v1617182740965"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <i class="fas fa-tshirt"></i>
+          <span>LaundryGo</span>
+          <small>by Alya & Mutia</small>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#harga">Harga</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/6282398433625" target="_blank"
+            ><i class="fab fa-whatsapp"></i
+          ></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>
+          © 2026 LaundryGo. Dibuat dengan
+          <i class="fas fa-heart" style="color: #e74c3c"></i> oleh Alya & Mutia
+        </p>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backTop" class="back-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
